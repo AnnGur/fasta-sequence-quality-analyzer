@@ -1,0 +1,40 @@
+
+Dataset 1 Statistics:
+
+Length:
+  mean: 399.11
+  std: 144.11
+  min: 150.00
+  max: 650.00
+
+Q-score:
+  mean: 20.89
+  std: 2.04
+  min: 14.18
+  max: 27.31
+
+N-count:
+  mean: 2.05
+  std: 2.05
+  min: 0.00
+  max: 14.00
+
+Dataset 2 Statistics:
+
+Length:
+  mean: 398.84
+  std: 145.12
+  min: 150.00
+  max: 650.00
+
+Q-score:
+  mean: 21.07
+  std: 2.02
+  min: 14.79
+  max: 27.31
+
+N-count:
+  mean: 2.00
+  std: 2.03
+  min: 0.00
+  max: 15.00
